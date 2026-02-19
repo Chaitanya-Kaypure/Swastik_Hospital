@@ -1,0 +1,399 @@
+/* ======================================================
+   REGISTRATION FORM – Clean, readable, hospital-grade
+====================================================== */
+
+.registration-page-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  padding: 24px 20px;
+  box-sizing: border-box;
+}
+
+.registration-form-page {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 28px 32px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* ======================================================
+   PAGE TITLE & SUBTITLE
+====================================================== */
+
+.registration-form-page h2 {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2f6f6c;
+  margin: 0 0 6px 0;
+  padding: 0;
+  border: none;
+}
+
+.registration-form-subtitle {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* ======================================================
+   HEADER ROW (TITLE + PRINT BUTTONS)
+====================================================== */
+
+.registration-form-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ======================================================
+   PRINT BUTTONS
+====================================================== */
+
+.print-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.print-btn {
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  border: 1px solid #2f6f6c;
+  background: #fff;
+  color: #2f6f6c;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.print-btn:hover {
+  background: #2f6f6c;
+  color: #fff;
+}
+
+/* ======================================================
+   FORM GRID
+====================================================== */
+
+.registration-form-fields {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+}
+
+.registration-form-fields .form-row {
+  flex: 1 1 calc(50% - 12px);
+  min-width: 200px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.registration-form-fields .form-row.full-width {
+  flex: 1 1 100%;
+}
+
+.form-row label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ======================================================
+   INPUTS
+====================================================== */
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  background: #fff;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-row input:hover,
+.form-row select:hover {
+  border-color: #9ca3af;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: #2f6f6c;
+  box-shadow: 0 0 0 3px rgba(47, 111, 108, 0.15);
+}
+
+.form-row textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* ======================================================
+   READONLY UHID
+====================================================== */
+
+.readonly-uhid {
+  background: #f3f4f6;
+  color: #4b5563;
+  cursor: default;
+  font-weight: 500;
+}
+
+/* ======================================================
+   AGE / DOB ROW
+====================================================== */
+
+.age-dob-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.age-dob-row input {
+  flex: 1;
+  min-width: 80px;
+}
+
+/* ======================================================
+   CHECKBOX
+====================================================== */
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #2f6f6c;
+}
+
+/* ======================================================
+   BAHMNI COLLAPSIBLE SECTIONS
+====================================================== */
+
+.bahmni-section {
+  border: 1px solid #e5e7eb;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fafafa;
+}
+
+.bahmni-section-header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  background: #fff;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2f6f6c;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.2s;
+}
+
+.bahmni-section-header:hover {
+  background: #f0f9f8;
+}
+
+.bahmni-section-icon {
+  font-size: 11px;
+  color: #6b7280;
+  margin-left: 8px;
+}
+
+.bahmni-section-body {
+  padding: 20px 18px;
+  border-top: 1px solid #e5e7eb;
+  background: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px 24px;
+}
+
+.bahmni-section-body .form-row {
+  flex: 1 1 calc(50% - 12px);
+  min-width: 200px;
+}
+
+.bahmni-section-body .form-row.full-width {
+  flex: 1 1 100%;
+}
+
+/* ======================================================
+   VISIT ACTIONS (SAVE + START VISIT BUTTONS)
+====================================================== */
+
+.visit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 22px;
+  border-top: 2px solid #e5e7eb;
+  width: 100%;
+}
+
+.registration-submit-btn {
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #2f6f6c;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.registration-submit-btn:hover:not(:disabled) {
+  background: #276562;
+}
+
+.registration-submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.visit-btn {
+  padding: 12px 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 2px solid #2f6f6c;
+  background: #fff;
+  color: #2f6f6c;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.visit-btn:hover:not(:disabled) {
+  background: #2f6f6c;
+  color: #fff;
+}
+
+.visit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* ======================================================
+   PATIENT SUMMARY (PRINT ONLY – hidden on screen)
+====================================================== */
+
+.patient-summary-print {
+  display: none;
+  padding: 20px;
+  font-size: 14px;
+  color: #374151;
+}
+
+.patient-summary-print .print-hospital-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #2f6f6c;
+  margin-bottom: 14px;
+}
+
+.patient-summary-print p {
+  margin: 8px 0;
+  line-height: 1.5;
+}
+
+/* ======================================================
+   PRINT MODE
+====================================================== */
+
+@media print {
+
+  /* HIDE EVERYTHING by default */
+  body * {
+    visibility: hidden;
+  }
+
+  /* SHOW only the print section content */
+  .print-section,
+  .print-section * {
+    visibility: visible;
+  }
+
+  /* Position the print section at top left */
+  .print-section {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white;
+  }
+
+  /* Explicitly hide non-print elements to be safe */
+  .no-print,
+  .registration-form-header-row,
+  .registration-form-fields,
+  .visit-actions {
+    display: none !important;
+  }
+}
+
+/* ======================================================
+   RESPONSIVE
+====================================================== */
+
+@media (max-width: 768px) {
+  .registration-page-wrapper {
+    padding: 16px 12px;
+  }
+
+  .registration-form-page {
+    padding: 20px 18px;
+  }
+
+  .registration-form-header-row {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 20px;
+  }
+
+  .registration-form-fields .form-row {
+    flex: 1 1 100%;
+    min-width: 0;
+  }
+
+  .visit-actions {
+    flex-direction: column;
+    margin-top: 22px;
+  }
+
+  .visit-actions .registration-submit-btn,
+  .visit-actions .visit-btn {
+    width: 100%;
+  }
+}
