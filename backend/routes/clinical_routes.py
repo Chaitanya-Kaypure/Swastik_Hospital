@@ -18,7 +18,9 @@ def get_clinical_opd():
                 "name": patient.get("full_name"),
                 "age": patient.get("age"),
                 "gender": patient.get("gender"),
-                "doctor": opd.get("doctor")
+                "doctor": opd.get("doctor"),
+                "chief_complaint": patient.get("chief_complaint", ""),
+                "past_history": patient.get("past_history", "")
             })
     return results
 
@@ -36,6 +38,8 @@ def get_clinical_ipd():
                 "gender": patient.get("gender"),
                 "doctor": ipd.get("doctor"),
                 "ward": ipd.get("ward"),
-                "bed": ipd.get("bed")
+                "bed": ipd.get("bed"),
+                "chief_complaint": patient.get("chief_complaint", ""),
+                "past_history": patient.get("past_history", "")
             })
     return results

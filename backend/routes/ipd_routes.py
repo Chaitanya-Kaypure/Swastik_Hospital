@@ -15,6 +15,13 @@ def admit_patient(data: dict):
         "doctor": data.get("doctor"),
         "ward": data.get("ward"),
         "bed": data.get("bed"),
+        
+        # Psychiatric Admission Fields
+        "risk_on_admission": data.get("risk_on_admission", "Low"),
+        "behavior_observation": data.get("behavior_observation", ""),
+        "guardian_name": data.get("guardian_name", ""),
+        "guardian_contact": data.get("guardian_contact", ""),
+        
         "status": "Active",
         "created_at": datetime.utcnow()
     }

@@ -21,9 +21,42 @@ def register_patient(data: dict):
         "age": data.get("age"),
         "gender": data.get("gender"),
         "phone": data.get("phone"),
+        "chief_complaint": data.get("chief_complaint"),
+        "past_history": data.get("past_history"),
         "created_at": datetime.utcnow()
     }
     
     patients_collection.insert_one(patient_data)
     
     return {"uhid": uhid}
+@router.get("/")
+def get_patients():
+    patients = []
+    for p in patients_collection.find({}):
+        p["_id"] = str(p["_id"])
+        patients.append(p)
+    return patients
+
+@router.get("/search")
+def search_patients(query: str):
+    # Search by UHID or Name (case-insensitive regex)
+    results = []
+    cursor = patients_collection.find({
+        "$or": [
+            {"uhid": {"$regex": query, "$options": "i"}},
+            {"full_name": {"$regex": query, "$options": "i"}}
+        ]
+    }).limit(10)
+    
+    for p in cursor:
+        p["_id"] = str(p["_id"])
+        results.append(p)
+    return results
+
+@router.get("/{uhid}")
+def get_patient_by_uhid(uhid: str):
+    patient = patients_collection.find_one({"uhid": uhid})
+    if patient:
+        patient["_id"] = str(patient["_id"])
+        return patient
+    return {"error": "Patient not found"}

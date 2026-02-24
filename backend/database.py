@@ -15,4 +15,7 @@ opd_collection = db["opd"]
 ipd_collection = db["ipd"]
 doctors_collection = db["doctors"]
 appointments_collection = db["appointments"]
+psychiatric_consultations_collection = db["psychiatric_consultations"]
+rehab_collection = db["rehab"]
+documents_collection = db["documents"]
 

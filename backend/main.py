@@ -8,6 +8,10 @@ from routes.ipd_routes import router as ipd_router
 from routes.clinical_routes import router as clinical_router
 from routes.lab_routes import router as lab_router
 from routes.appointment_routes import router as appointment_router
+from routes.dashboard_routes import router as dashboard_router
+from routes.reports_routes import router as reports_router
+from routes.psychiatric_routes import router as psychiatric_router
+from routes.document_routes import router as document_router
 
 app = FastAPI()
 
@@ -26,3 +30,7 @@ app.include_router(ipd_router)
 app.include_router(clinical_router)
 app.include_router(lab_router)
 app.include_router(appointment_router)
+app.include_router(dashboard_router)
+app.include_router(reports_router)
+app.include_router(psychiatric_router)
+app.include_router(document_router)
